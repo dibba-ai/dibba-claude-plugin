@@ -1,0 +1,15 @@
+{
+  "name": "dibba-ai",
+  "description": "The Dibba.ai plugin: personal spending, budgets and savings goals in Claude.",
+  "owner": {
+    "name": "Dibba.ai",
+    "url": "https://dibba.ai"
+  },
+  "plugins": [
+    {
+      "name": "dibba-ai",
+      "source": "./",
+      "description": "Connect Dibba.ai to view and manage personal spending, budgets, and savings goals."
+    }
+  ]
+}

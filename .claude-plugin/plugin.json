@@ -1,0 +1,19 @@
+{
+  "name": "dibba-ai",
+  "displayName": "Dibba.ai",
+  "version": "1.0.0",
+  "description": "Connect Dibba.ai to view and manage personal spending, budgets, and savings goals.",
+  "author": {
+    "name": "Klim Safonov",
+    "url": "https://dibba.ai"
+  },
+  "homepage": "https://dibba.ai",
+  "repository": "https://github.com/dibba-ai/dibba-claude-plugin",
+  "license": "MIT",
+  "keywords": ["finance", "budget", "expenses", "savings", "personal-finance"],
+  "icon": "./assets/dibba-logo.png",
+  "documentationUrl": "https://github.com/dibba-ai/dibba-claude-plugin#readme",
+  "supportUrl": "https://dibba.ai/support",
+  "privacyPolicyUrl": "https://dibba.ai/privacy",
+  "termsOfServiceUrl": "https://dibba.ai/terms"
+}
