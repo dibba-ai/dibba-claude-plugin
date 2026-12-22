@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dibba-ai/dibba",
+  "title": "Dibba.ai",
+  "description": "Track spending, budgets and savings goals in Dibba.ai. Query, add and fix transactions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dibba.ai/mcp",
+  "repository": {
+    "url": "https://github.com/dibba-ai/dibba-claude-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/dibba-ai/dibba-claude-plugin/main/assets/dibba-logo.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.dibba.ai/mcp"
+    }
+  ]
+}

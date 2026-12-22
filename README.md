@@ -35,6 +35,21 @@ In Claude Code you can also install it straight from this repository:
 /plugin install dibba-ai --marketplace dibba-ai/dibba-claude-plugin
 ```
 
+### Other MCP clients
+
+Cursor, VS Code, ChatGPT and any client that supports remote MCP servers with
+OAuth can connect to the same server over Streamable HTTP:
+
+```json
+{
+  "mcpServers": {
+    "dibba-ai": {
+      "url": "https://api.dibba.ai/mcp"
+    }
+  }
+}
+```
+
 You need a Dibba account. Create one in the Dibba app first.
 
 ## Free plan and Premium
@@ -47,6 +62,7 @@ iOS app, unlocks full history, monthly and yearly summaries, and more goals.
 
 - `.mcp.json`: the Dibba MCP server, `https://api.dibba.ai/mcp`
   (OAuth sign-in, 13 tools).
+- `server.json`: the entry for the official MCP Registry.
 - `skills/dibba`: how Claude should use the tools. It looks data up before
   answering and confirms before it edits or deletes anything.
 
